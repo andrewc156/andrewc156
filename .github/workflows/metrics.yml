@@ -17,7 +17,8 @@ jobs:
           token: ${{ github.token }}
           user: ${{ github.repository_owner }}
           filename: github-metrics.svg
-          base: header, repositories
-          plugin_languages: yes
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
           plugins_errors_fatal: yes
           config_timezone: America/New_York
