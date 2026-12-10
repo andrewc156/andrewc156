@@ -22,7 +22,7 @@ I'm a **Mathematics** and **Data Science & Analytics** double major at **Kennesa
 - **LinkedIn:** [Andrew's LinkedIn](https://www.linkedin.com/in/andrewchincea/)
 
 ## 📊 GitHub Stats
-![Andrew's GitHub stats](https://github-readme-stats.vercel.app/api?username=andrewc156&show_icons=true&theme=radical)
+![Andrew's GitHub contributions over the past year, with daily activity and streaks](./github-metrics.svg)
 
 Thank you for visiting my profile!
 
